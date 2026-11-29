@@ -1,0 +1,301 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+---
+
+<BaseLayout title="About" description="Learn more about Izo - Developer & Creator">
+  <Section title="About Me" subtitle="A bit about my journey and philosophy" id="about">
+    <div class="about-content">
+      <div class="about-text">
+        <p>
+          I'm a full-stack developer passionate about building beautiful, performant, and accessible web experiences.
+          With years of experience in modern web technologies, I specialize in creating applications that are both
+          technically robust and delightful to use.
+        </p>
+        <p>
+          My journey started with curiosity about how things work on the web. What began as tinkering with HTML and CSS
+          evolved into a deep appreciation for the entire web platform — from browser rendering pipelines to serverless
+          architectures at the edge.
+        </p>
+        <p>
+          Today, I focus on <strong>Astro</strong> for its island architecture and performance, <strong>Cloudflare Workers</strong>
+          for edge computing, and <strong>TypeScript</strong> for type safety across the stack. I believe in choosing
+          the right tool for the job, not the trendiest one.
+        </p>
+      </div>
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">50+</span>
+          <span class="stat-label">Projects Delivered</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Open Source Contributions</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <style>
+      .about-content {
+        display: grid;
+        gap: 3rem;
+        align-items: start;
+      }
+
+      .about-text {
+        max-width: 48rem;
+      }
+
+      .about-text p {
+        margin-bottom: 1.5rem;
+        color: var(--color-text-muted);
+        font-size: 1.0625rem;
+        line-height: 1.8;
+      }
+
+      .about-stats {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+      }
+
+      .stat {
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: 1rem;
+        padding: 2rem;
+        text-align: center;
+        transition: all 0.3s ease;
+      }
+
+      .stat:hover {
+        border-color: var(--color-accent);
+      }
+
+      .stat-number {
+        display: block;
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--color-accent);
+        line-height: 1;
+        margin-bottom: 0.5rem;
+      }
+
+      .stat-label {
+        color: var(--color-text-muted);
+        font-size: 0.9375rem;
+      }
+
+      @media (max-width: 640px) {
+        .about-stats {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </Section>
+
+  <Section title="My Approach" subtitle="How I work and what I value" id="approach">
+    <div class="approach-grid">
+      <article class="approach-card">
+        <div class="approach-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <h3>Performance First</h3>
+        <p>Every decision is measured against its impact on Core Web Vitals. Fast websites convert better, rank higher, and respect users' time.</p>
+      </article>
+      <article class="approach-card">
+        <div class="approach-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </div>
+        <h3>Accessibility by Default</h3>
+        <p>Inclusive design isn't an afterthought. Semantic HTML, proper contrast, keyboard navigation, and screen reader support are baseline requirements.</p>
+      </article>
+      <article class="approach-card">
+        <div class="approach-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"/>
+            <polyline points="8 18 2 12 8 6"/>
+          </svg>
+        </div>
+        <h3>Clean Architecture</h3>
+        <p>Maintainable code through clear separation of concerns, typed interfaces, and thoughtful abstractions that scale with your team.</p>
+      </article>
+      <article class="approach-card">
+        <div class="approach-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h3>Security Minded</h3>
+        <p>Defense in depth: CSP headers, input validation, dependency auditing, and secure defaults protect users and data.</p>
+      </article>
+    </div>
+    <style>
+      .approach-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .approach-card {
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: 1rem;
+        padding: 2rem;
+        text-align: center;
+        transition: all 0.3s ease;
+      }
+
+      .approach-card:hover {
+        border-color: var(--color-accent);
+        transform: translateY(-4px);
+      }
+
+      .approach-icon {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        background: rgba(0, 212, 170, 0.1);
+        border-radius: 1rem;
+        color: var(--color-accent);
+        margin-bottom: 1rem;
+      }
+
+      .approach-card h3 {
+        font-size: 1.125rem;
+        font-weight: 600;
+        margin-bottom: 0.75rem;
+      }
+
+      .approach-card p {
+        color: var(--color-text-muted);
+        font-size: 0.9375rem;
+        line-height: 1.6;
+      }
+    </style>
+  </Section>
+
+  <Section title="Experience" subtitle="Selected roles and highlights" id="experience">
+    <div class="timeline">
+      <article class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2022 — Present</div>
+          <h3>Senior Full-Stack Developer</h3>
+          <p class="timeline-company">Freelance / Consulting</p>
+          <p>Architecting and delivering modern web applications for startups and enterprises. Specializing in Astro, Cloudflare Workers, and edge-first architectures.</p>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2020 — 2022</div>
+          <h3>Full-Stack Developer</h3>
+          <p class="timeline-company">Tech Startup</p>
+          <p>Built and scaled a B2B SaaS platform from MVP to 10k+ users. Led migration to TypeScript, implemented CI/CD, and optimized database performance.</p>
+        </div>
+      </article>
+      <article class="timeline-item">
+        <div class="timeline-marker"></div>
+        <div class="timeline-content">
+          <div class="timeline-date">2018 — 2020</div>
+          <h3>Frontend Developer</h3>
+          <p class="timeline-company">Digital Agency</p>
+          <p>Delivered 30+ client projects ranging from marketing sites to complex web apps. Championed component-driven development and design systems.</p>
+        </div>
+      </article>
+    </div>
+    <style>
+      .timeline {
+        position: relative;
+        max-width: 48rem;
+      }
+
+      .timeline::before {
+        content: '';
+        position: absolute;
+        left: 1.5rem;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: var(--color-border);
+      }
+
+      .timeline-item {
+        position: relative;
+        display: flex;
+        gap: 1.5rem;
+        padding-bottom: 2.5rem;
+      }
+
+      .timeline-item:last-child {
+        padding-bottom: 0;
+      }
+
+      .timeline-marker {
+        position: relative;
+        width: 3rem;
+        height: 3rem;
+        flex-shrink: 0;
+      }
+
+      .timeline-marker::before {
+        content: '';
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 1.5rem;
+        height: 1.5rem;
+        border-radius: 50%;
+        background: var(--color-accent);
+        border: 3px solid var(--color-bg);
+        z-index: 1;
+      }
+
+      .timeline-content {
+        flex: 1;
+      }
+
+      .timeline-date {
+        color: var(--color-accent);
+        font-size: 0.875rem;
+        font-weight: 600;
+        margin-bottom: 0.25rem;
+      }
+
+      .timeline-content h3 {
+        font-size: 1.125rem;
+        font-weight: 600;
+        margin-bottom: 0.25rem;
+      }
+
+      .timeline-company {
+        color: var(--color-text-muted);
+        font-size: 0.9375rem;
+        margin-bottom: 0.75rem;
+      }
+
+      .timeline-content p {
+        color: var(--color-text-muted);
+        line-height: 1.6;
+      }
+    </style>
+  </Section>
+</BaseLayout>

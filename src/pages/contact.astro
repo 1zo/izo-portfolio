@@ -1,0 +1,435 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+---
+
+<BaseLayout title="Contact" description="Get in touch with Izo - Available for projects, consulting, and collaboration">
+  <Section title="Get in Touch" subtitle="Have a project in mind? Let's talk about how we can work together." id="contact">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Let's start a conversation</h3>
+        <p>
+          Whether you have a specific project in mind, need technical consulting, or just want to say hello,
+          I'd love to hear from you. I typically respond within 24-48 hours.
+        </p>
+
+        <div class="contact-methods">
+          <a href="mailto:hello@izo.dev" class="contact-method">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">hello@izo.dev</span>
+            </div>
+          </a>
+
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-method">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/izo</span>
+            </div>
+          </a>
+
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-method">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/izo</span>
+            </div>
+          </a>
+
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="contact-method">
+            <div class="contact-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">Twitter</span>
+              <span class="contact-value">@izo</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required placeholder="Your name" />
+          <span class="form-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="your@email.com" />
+          <span class="form-error" aria-live="polite"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="project-type">Project Type</label>
+          <select id="project-type" name="project_type">
+            <option value="">Select a type</option>
+            <option value="freelance">Freelance Project</option>
+            <option value="consulting">Technical Consulting</option>
+            <option value="full-time">Full-time Opportunity</option>
+            <option value="collaboration">Open Source Collaboration</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="budget">Budget Range</label>
+          <select id="budget" name="budget">
+            <option value="">Select a range</option>
+            <option value="under-5k">Under $5,000</option>
+            <option value="5k-15k">$5,000 - $15,000</option>
+            <option value="15k-30k">$15,000 - $30,000</option>
+            <option value="30k-50k">$30,000 - $50,000</option>
+            <option value="50k-plus">$50,000+</option>
+            <option value="not-sure">Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required placeholder="Tell me about your project, timeline, and what you're looking for..."></textarea>
+          <span class="form-error" aria-live="polite"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+          <span class="btn-text">Send Message</span>
+          <span class="btn-loading" hidden>
+            <svg class="spinner" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" stroke-opacity="0.25"/>
+              <path d="M12 2a10 10 0 0 1 10 10" stroke-opacity="1">
+                <animateTransform attributeName="transform" type="rotate" dur="1s" from="0 12 12" to="360 12 12" repeatCount="indefinite"/>
+              </path>
+            </svg>
+            Sending...
+          </span>
+        </button>
+
+        <div id="form-status" class="form-status" aria-live="polite" hidden></div>
+        <p class="form-note">By submitting, you agree to our <a href="/privacy/">Privacy Policy</a>.</p>
+      </form>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const form = document.getElementById('contact-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const btnText = submitBtn.querySelector('.btn-text');
+        const btnLoading = submitBtn.querySelector('.btn-loading');
+        const statusDiv = document.getElementById('form-status');
+
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+
+          // Clear previous errors
+          form.querySelectorAll('.form-error').forEach(el => el.textContent = '');
+          form.querySelectorAll('input, select, textarea').forEach(el => el.classList.remove('error'));
+          statusDiv.hidden = true;
+          statusDiv.className = 'form-status';
+          statusDiv.textContent = '';
+
+          // Show loading state
+          submitBtn.disabled = true;
+          btnText.hidden = true;
+          btnLoading.hidden = false;
+
+          const formData = new FormData(form);
+
+          try {
+            const response = await fetch('/api/contact', {
+              method: 'POST',
+              body: formData,
+            });
+
+            const data = await response.json();
+
+            if (!response.ok) {
+              // Handle validation errors
+              if (data.errors) {
+                Object.entries(data.errors).forEach(([field, message]) => {
+                  const input = form.querySelector(`[name="${field}"]`);
+                  const errorEl = input?.parentElement?.querySelector('.form-error');
+                  if (input) input.classList.add('error');
+                  if (errorEl) errorEl.textContent = message as string;
+                });
+              }
+              throw new Error(data.error || 'Submission failed');
+            }
+
+            // Success
+            statusDiv.hidden = false;
+            statusDiv.className = 'form-status success';
+            statusDiv.innerHTML = `
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.5rem; vertical-align: middle;">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+              Message sent successfully! I'll get back to you within 24-48 hours.
+            `;
+            form.reset();
+
+          } catch (error) {
+            statusDiv.hidden = false;
+            statusDiv.className = 'form-status error';
+            statusDiv.innerHTML = `
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.5rem; vertical-align: middle;">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="15" y1="9" x2="9" y2="15"/>
+                <line x1="9" y1="9" x2="15" y2="15"/>
+              </svg>
+              ${error instanceof Error ? error.message : 'Something went wrong. Please try again.'}
+            `;
+          } finally {
+            submitBtn.disabled = false;
+            btnText.hidden = false;
+            btnLoading.hidden = true;
+          }
+        });
+
+        // Real-time validation
+        form.querySelectorAll('input[required], textarea[required]').forEach(input => {
+          input.addEventListener('blur', () => validateField(input));
+          input.addEventListener('input', () => {
+            if (input.classList.contains('error')) {
+              validateField(input);
+            }
+          });
+        });
+
+        function validateField(input: HTMLInputElement | HTMLTextAreaElement) {
+          const errorEl = input.parentElement?.querySelector('.form-error');
+          let message = '';
+
+          if (input.required && !input.value.trim()) {
+            message = `${input.name.charAt(0).toUpperCase() + input.name.slice(1)} is required`;
+          } else if (input.type === 'email' && input.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.value)) {
+            message = 'Please enter a valid email address';
+          }
+
+          if (message) {
+            input.classList.add('error');
+            if (errorEl) errorEl.textContent = message;
+          } else {
+            input.classList.remove('error');
+            if (errorEl) errorEl.textContent = '';
+          }
+        }
+      });
+    </script>
+
+    <style>
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        align-items: start;
+      }
+
+      .contact-info h3 {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 1rem;
+      }
+
+      .contact-info > p {
+        color: var(--color-text-muted);
+        margin-bottom: 2rem;
+        line-height: 1.7;
+      }
+
+      .contact-methods {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .contact-method {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        padding: 1rem;
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: 0.75rem;
+        transition: all 0.2s ease;
+      }
+
+      .contact-method:hover {
+        border-color: var(--color-accent);
+      }
+
+      .contact-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background: rgba(0, 212, 170, 0.1);
+        border-radius: 0.5rem;
+        color: var(--color-accent);
+        flex-shrink: 0;
+      }
+
+      .contact-label {
+        display: block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--color-text-muted);
+        margin-bottom: 0.125rem;
+      }
+
+      .contact-value {
+        color: var(--color-text);
+        font-weight: 500;
+      }
+
+      .contact-form {
+        background: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: 1rem;
+        padding: 2rem;
+      }
+
+      .form-group {
+        margin-bottom: 1.5rem;
+        position: relative;
+      }
+
+      .form-group label {
+        display: block;
+        font-weight: 500;
+        margin-bottom: 0.5rem;
+        font-size: 0.9375rem;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        background: var(--color-bg);
+        border: 1px solid var(--color-border);
+        border-radius: 0.5rem;
+        padding: 0.875rem 1rem;
+        color: var(--color-text);
+        font-family: inherit;
+        font-size: 0.9375rem;
+        transition: all 0.2s ease;
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        outline: none;
+        border-color: var(--color-accent);
+        box-shadow: 0 0 0 3px rgba(0, 212, 170, 0.15);
+      }
+
+      .form-group input.error,
+      .form-group textarea.error {
+        border-color: #ef4444;
+      }
+
+      .form-group input.error:focus,
+      .form-group textarea.error:focus {
+        box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+      }
+
+      .form-error {
+        display: block;
+        color: #ef4444;
+        font-size: 0.8125rem;
+        margin-top: 0.375rem;
+        min-height: 1.25rem;
+      }
+
+      .form-group input::placeholder,
+      .form-group textarea::placeholder {
+        color: var(--color-text-muted);
+      }
+
+      .btn-full {
+        width: 100%;
+        margin-top: 0.5rem;
+      }
+
+      .btn-loading {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .spinner {
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+
+      .form-status {
+        padding: 1rem;
+        border-radius: 0.5rem;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+      }
+
+      .form-status.success {
+        background: rgba(16, 185, 129, 0.15);
+        border: 1px solid #10b981;
+        color: #10b981;
+      }
+
+      .form-status.error {
+        background: rgba(239, 68, 68, 0.15);
+        border: 1px solid #ef4444;
+        color: #ef4444;
+      }
+
+      .form-note {
+        text-align: center;
+        margin-top: 1rem;
+        font-size: 0.8125rem;
+        color: var(--color-text-muted);
+      }
+
+      .form-note a {
+        color: var(--color-accent);
+      }
+
+      @media (max-width: 768px) {
+        .contact-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .contact-form {
+          padding: 1.5rem;
+        }
+      }
+    </style>
+  </Section>
+</BaseLayout>

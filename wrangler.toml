@@ -1,0 +1,29 @@
+name = "izo-portfolio"
+compatibility_date = "2024-11-29"
+compatibility_flags = ["nodejs_compat"]
+
+# Assets configuration (static files served from Workers)
+[assets]
+directory = "./dist/client"
+binding = "ASSETS"
+
+# Optional: KV namespace for sessions/caching
+# [[kv_namespaces]]
+# binding = "SESSION"
+# id = "your-kv-namespace-id"
+
+# Optional: D1 database
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "portfolio-db"
+# database_id = "your-d1-database-id"
+
+# Optional: R2 bucket for uploads
+# [[r2_buckets]]
+# binding = "UPLOADS"
+# bucket_name = "portfolio-uploads"
+
+# Optional: Durable Objects
+# [[durable_objects.bindings]]
+# name = "RATE_LIMITER"
+# class_name = "RateLimiter"

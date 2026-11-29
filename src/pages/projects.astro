@@ -1,0 +1,74 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Section from '../components/Section.astro';
+import Card from '../components/Card.astro';
+---
+
+<BaseLayout title="Projects" description="Portfolio projects by Izo - Full-stack web applications, open source, and experiments">
+  <Section title="All Projects" subtitle="Complete portfolio of work including client projects, open source, and experiments" id="projects">
+    <div class="projects-grid">
+      <Card
+        title="E-Commerce Platform"
+        description="Full-stack e-commerce solution with real-time inventory, payment processing, and admin dashboard. Built with Astro, Node.js, and PostgreSQL."
+        tags={["Astro", "Node.js", "PostgreSQL", "Stripe"]}
+        href="/projects/ecommerce/"
+        featured={true}
+      />
+      <Card
+        title="Task Management App"
+        description="Collaborative task manager with real-time updates, team workspaces, and progressive web app capabilities."
+        tags={["React", "TypeScript", "Firebase", "PWA"]}
+        href="/projects/taskmanager/"
+      />
+      <Card
+        title="Analytics Dashboard"
+        description="Real-time analytics visualization with customizable widgets, data export, and multi-tenant architecture."
+        tags={["Vue.js", "D3.js", "Node.js", "WebSockets"]}
+        href="/projects/analytics/"
+      />
+      <Card
+        title="Design System"
+        description="Comprehensive component library with Storybook documentation, design tokens, and automated visual regression testing."
+        tags={["React", "Storybook", "TypeScript", "Chromatic"]}
+        href="/projects/design-system/"
+      />
+      <Card
+        title="Marketing Site Generator"
+        description="Static site generator for marketing teams with visual page builder, A/B testing, and multi-language support."
+        tags={["Astro", "React", "Contentful", "Vercel"]}
+        href="/projects/marketing-gen/"
+      />
+      <Card
+        title="Real-time Chat App"
+        description="End-to-end encrypted messaging with file sharing, voice messages, and cross-platform synchronization."
+        tags={["Svelte", "WebRTC", "Rust", "Cloudflare"]}
+        href="/projects/chat-app/"
+      />
+      <Card
+        title="Open Source: Astro Theme"
+        description="Minimal, performant blog theme for Astro with syntax highlighting, RSS, search, and SEO optimization."
+        tags={["Astro", "TypeScript", "Open Source"]}
+        href="https://github.com"
+      />
+      <Card
+        title="Open Source: CLI Tool"
+        description="Developer productivity CLI for scaffolding projects, managing dependencies, and automating workflows."
+        tags={["Node.js", "TypeScript", "Open Source", "OCLIF"]}
+        href="https://github.com"
+      />
+    </div>
+    <style>
+      .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 1.5rem;
+      }
+
+      @media (max-width: 1024px) {
+        .projects-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </Section>
+</BaseLayout>
